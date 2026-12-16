@@ -4,11 +4,11 @@ I'm a software developer with five years of experience, specializing in modern w
 
 ### New: Spotter
 
-Stuck on a screen? [Spotter](https://github.com/ergini/spotter) looks at the window you share and rings the next thing to click. It runs in a browser tab on Windows, Mac and Linux, with your own AI key. You keep the mouse.
+Stuck in an app? [Spotter](https://github.com/ergini/spotter) sits on top of your screen and rings the next thing to press. You press it, or turn a dial and let it do the steps. Any run can be saved as a guide with pictures, so you only explain it once.
 
-[![Spotter rings the Settings button in an invoicing app](https://raw.githubusercontent.com/ergini/spotter/main/docs/example.png)](https://ergini.com/spotter)
+[![Spotter rings the next row to open in an invoicing app](https://raw.githubusercontent.com/ergini/spotter/main/docs/app.png)](https://ergini.com/spotter)
 
-[Try the example](https://ergini.github.io/spotter/#example), no key needed.
+Free and open source, for Mac, Windows and Linux. [Download it](https://ergini.com/spotter) or [try it in the browser](https://ergini.github.io/spotter/#example), no key needed for the example.
 
 ### Tools & Technologies I Use
 
