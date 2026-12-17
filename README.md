@@ -10,6 +10,15 @@ Stuck in an app? [Spotter](https://github.com/ergini/spotter) sits on top of you
 
 Free and open source, for Mac, Windows and Linux. [Download it](https://ergini.com/spotter) or [try it in the browser](https://ergini.github.io/spotter/#example), no key needed for the example.
 
+### Also free
+
+- [Swarm It](https://github.com/ergini/swarm-it): one job, split between several Claude Code or Codex helpers without them writing over each other. [Plan yours in the browser](https://ergini.com/swarm-it), then see [what the swarm cost you](https://ergini.com/swarm-payroll).
+- [Socratic](https://github.com/ergini/socratic-method): makes a coding agent predict the result, run it, and look at the gap before it says "done". `npx socratic-method`
+- [AI model shutdown dates](https://ergini.com/tools/ai-model-shutdown-checker): paste your code and see which OpenAI, Claude and Gemini models in it are about to go off.
+- [E-invoice checker](https://ergini.com/tools/e-invoice-checker): opens XRechnung and ZUGFeRD invoices in the browser and says what is wrong with them.
+
+More [free tools](https://ergini.com/tools) and [notes](https://ergini.com/blog) are on my site. If you want something like this built for your company, [tell me what eats your week](https://ergini.com/hire).
+
 ### Tools & Technologies I Use
 
 - **TypeScript & JavaScript**: I rely on these languages to build scalable and maintainable web applications.
